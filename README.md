@@ -4,10 +4,10 @@
   <img src="https://img.shields.io/badge/License-MIT-F59E0B?style=for-the-badge" alt="MIT License">
 </p>
 
-<h1 align="center">🚀 Mini Tech Entrepreneur Skills</h1>
+<h1 align="center">🚀 Lean Founder Kit</h1>
 
 <p align="center">
-  <strong>A plug-and-play Claude Code skills kit for solo founders and small teams building lean tech products.</strong><br>
+  <strong>15 plug-and-play AI skills for solo founders and small virtual teams — from idea validation to running the company.</strong><br>
   Inspired by <a href="https://themininmalistentrepreneur.com">The Minimalist Entrepreneur</a> by Sahil Lavingia.
 </p>
 
@@ -27,7 +27,7 @@
 
 ```bash
 # 1. Clone into your project
-git clone https://github.com/YOUR_USERNAME/mini-tech-entrepreneur-skills.git .claude-skills
+git clone https://github.com/mr3826/lean-founder-kit.git .claude-skills
 
 # 2. Copy the .claude folder into your project root
 cp -r .claude-skills/.claude ./
@@ -41,7 +41,7 @@ claude
 
 ```bash
 # Use as a template for new projects
-gh repo create my-startup --template YOUR_USERNAME/mini-tech-entrepreneur-skills
+gh repo create my-startup --template mr3826/lean-founder-kit
 ```
 
 ---
