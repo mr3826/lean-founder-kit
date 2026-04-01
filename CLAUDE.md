@@ -1,13 +1,13 @@
 # Mini Tech Entrepreneur Skills — Team Instructions
 
-This project is a Claude Code workspace for building and validating entrepreneurial ideas using the Minimalist Entrepreneur framework by Sahil Lavingia.
+This project is a Claude Code workspace for building and running a small virtual company using the Minimalist Entrepreneur framework by Sahil Lavingia.
 
 ## Project Context
 
-- **Focus:** Lean startup validation, MVP development, skill-based AI tooling
+- **Focus:** Lean startup validation, MVP development, virtual company operations
 - **Framework:** The Minimalist Entrepreneur — community-first, revenue-before-growth
 - **Stack:** Choose the simplest tech that works; validate before building
-- **Audience:** Solo founders, indie hackers, small teams (1-5 people)
+- **Audience:** Solo founders, indie hackers, small virtual teams (1-10 people)
 
 ## Rules
 
@@ -18,15 +18,35 @@ This project is a Claude Code workspace for building and validating entrepreneur
 
 ## Skills
 
+### 🔨 Building & Shipping
+
 | Skill | When to Use |
 |---|---|
 | `validate-idea` | Before building anything — validate demand first |
 | `mvp-scaffold` | Starting a new product after validation passes |
 | `landing-page` | Creating a conversion-optimized product page |
-| `pitch-deck` | Preparing for fundraising or partnerships |
-| `growth-loop` | Designing retention and growth strategy |
 | `deploy` | Deploying to staging or production |
 | `security-review` | Before any deployment, or on auth/security changes |
+| `ci-cd-monitoring` | Setting up pipelines, error tracking, uptime monitoring |
+
+### 💰 Business & Growth
+
+| Skill | When to Use |
+|---|---|
+| `pricing-strategy` | Setting or adjusting pricing and unit economics |
+| `pitch-deck` | Preparing for fundraising or partnerships |
+| `growth-loop` | Designing retention and growth strategy |
+| `content-seo` | Planning content marketing and organic traffic |
+
+### 🏢 Operations & Team
+
+| Skill | When to Use |
+|---|---|
+| `hiring-onboarding` | Hiring contractors, freelancers, or first employees |
+| `remote-team-ops` | Setting up async communication, meetings, docs culture |
+| `client-management` | Managing client projects, proposals, invoicing |
+| `customer-support` | Building support workflows, FAQs, response templates |
+| `legal-basics` | Generating ToS, Privacy Policy, contracts |
 
 ## Commands
 

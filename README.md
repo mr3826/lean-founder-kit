@@ -50,55 +50,83 @@ gh repo create my-startup --template YOUR_USERNAME/mini-tech-entrepreneur-skills
 
 ```
 .claude/
-├── skills/              # Reusable skill playbooks
-│   ├── deploy/          # Structured deployment checklist
-│   │   └── SKILL.md
-│   ├── security-review/ # Deep security audit (OWASP Top 10)
-│   │   └── SKILL.md
-│   ├── validate-idea/   # Lean idea validation workflow
-│   │   └── SKILL.md
-│   ├── mvp-scaffold/    # MVP project scaffolding
-│   │   └── SKILL.md
-│   ├── landing-page/    # High-conversion landing page builder
-│   │   └── SKILL.md
-│   ├── pitch-deck/      # Investor-ready pitch deck outline
-│   │   └── SKILL.md
-│   └── growth-loop/     # Lean growth & retention playbook
-│       └── SKILL.md
-├── commands/            # Slash commands (/deploy, /review, etc.)
+├── skills/                    # 15 Reusable skill playbooks
+│   │
+│   │  # 🔨 Building & Shipping
+│   ├── validate-idea/         # Lean idea validation workflow
+│   ├── mvp-scaffold/          # MVP project scaffolding
+│   ├── landing-page/          # High-conversion landing page builder
+│   ├── deploy/                # Structured deployment checklist
+│   ├── security-review/       # Deep security audit (OWASP Top 10)
+│   ├── ci-cd-monitoring/      # Pipelines, error tracking, uptime
+│   │
+│   │  # 💰 Business & Growth
+│   ├── pricing-strategy/      # Value-based pricing & unit economics
+│   ├── pitch-deck/            # 10-slide investor deck outline
+│   ├── growth-loop/           # Retention-first growth playbook
+│   ├── content-seo/           # Content marketing & organic traffic
+│   │
+│   │  # 🏢 Operations & Team
+│   ├── hiring-onboarding/     # Remote hiring & 30-day onboarding
+│   ├── remote-team-ops/       # Async communication & team rituals
+│   ├── client-management/     # Proposals, invoicing, project tracking
+│   ├── customer-support/      # Support workflows, FAQs, templates
+│   └── legal-basics/          # ToS, Privacy Policy, contracts
+│
+├── commands/                  # Slash commands
 │   ├── deploy.md
 │   ├── fix-issue.md
 │   ├── review.md
 │   ├── validate.md
 │   └── ship-it.md
-├── rules/               # Auto-enforced coding standards
+├── rules/                     # Auto-enforced coding standards
 │   ├── api-conventions.md
 │   ├── code-style.md
 │   ├── testing.md
 │   └── lean-principles.md
-├── agents/              # Specialized sub-agents
+├── agents/                    # Specialized sub-agents
 │   ├── code-reviewer.md
 │   ├── security-auditor.md
 │   └── startup-advisor.md
-├── settings.json        # Shared permissions
-└── settings.local.json  # Personal overrides (gitignored)
+├── settings.json              # Shared permissions
+└── settings.local.json        # Personal overrides (gitignored)
 ```
 
 ---
 
-## 🧠 Skills
+## 🧠 Skills (15 Total)
 
 Skills are **deep, reusable playbooks** that Claude auto-invokes when it detects a matching task.
 
+### 🔨 Building & Shipping
+
 | Skill | Trigger | What It Does |
 |---|---|---|
-| **Deploy** | Before any production push | 4-phase deployment checklist: verify → staging → production → monitor |
-| **Security Review** | Before deploys, on auth changes | OWASP Top 10 audit with severity-rated findings |
 | **Validate Idea** | "I have an idea for..." | Lean Canvas + manual-first validation framework |
 | **MVP Scaffold** | "Build me an MVP for..." | Opinionated project setup with just enough structure |
 | **Landing Page** | "Create a landing page for..." | Conversion-focused single page with email capture |
+| **Deploy** | Before any production push | 4-phase deployment checklist: verify → staging → production → monitor |
+| **Security Review** | Before deploys, on auth changes | OWASP Top 10 audit with severity-rated findings |
+| **CI/CD & Monitoring** | "Set up CI/CD..." | GitHub Actions pipelines, error tracking, uptime alerts |
+
+### 💰 Business & Growth
+
+| Skill | Trigger | What It Does |
+|---|---|---|
+| **Pricing Strategy** | "How should I price..." | Value-based pricing with unit economics validation |
 | **Pitch Deck** | "Help me pitch..." | 10-slide investor deck outline with storytelling structure |
 | **Growth Loop** | "How do I grow..." | Retention-first growth playbook for bootstrapped products |
+| **Content & SEO** | "Plan content marketing..." | High-ROI content calendar, keyword research, on-page SEO |
+
+### 🏢 Operations & Team
+
+| Skill | Trigger | What It Does |
+|---|---|---|
+| **Hiring & Onboarding** | "I need to hire..." | Remote sourcing, vetting, contracts, 30-day onboarding |
+| **Remote Team Ops** | "Set up team workflows..." | Async communication, meeting policy, docs culture |
+| **Client Management** | "Manage a client project..." | Proposals, scope tracking, invoicing, closeout |
+| **Customer Support** | "Set up support..." | Ticket triage, response templates, self-service docs |
+| **Legal Basics** | "I need a privacy policy..." | ToS, Privacy Policy, contracts, compliance checklist |
 
 ---
 
