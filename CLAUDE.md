@@ -1,4 +1,4 @@
-# Mini Tech Entrepreneur Skills — Team Instructions
+# Lean Founder Kit — Team Instructions
 
 This project is a Claude Code workspace for building and running a small virtual company using the Minimalist Entrepreneur framework by Sahil Lavingia.
 
