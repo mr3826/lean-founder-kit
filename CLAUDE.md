@@ -1,21 +1,57 @@
-# Entrepreneur Skills — Team Instructions
+# Mini Tech Entrepreneur Skills — Team Instructions
 
-This project is a Claude Code workspace for building and validating entrepreneurial ideas using the Minimalist Entrepreneur framework.
+This project is a Claude Code workspace for building and validating entrepreneurial ideas using the Minimalist Entrepreneur framework by Sahil Lavingia.
 
 ## Project Context
 
-- Focus: Garments buying house management, lean startup validation, skill-based tooling
-- Framework: The Minimalist Entrepreneur (Sahil Lavingia)
-- Stack: TBD — validate before building
+- **Focus:** Lean startup validation, MVP development, skill-based AI tooling
+- **Framework:** The Minimalist Entrepreneur — community-first, revenue-before-growth
+- **Stack:** Choose the simplest tech that works; validate before building
+- **Audience:** Solo founders, indie hackers, small teams (1-5 people)
 
 ## Rules
 
-- Follow rules in `.claude/rules/` for code style, testing, and API conventions
+- Follow rules in `.claude/rules/` for code style, testing, API conventions, and lean principles
 - Run security review before any deployment
 - All features must map to a validated customer problem
+- Ship small, ship often — PRs under 300 lines
 
-## Workflow
+## Skills
 
-- Use `/review` before merging any code
-- Use `/fix-issue` to apply fixes from tracked issues
-- Use `/deploy` only after checklist passes
+| Skill | When to Use |
+|---|---|
+| `validate-idea` | Before building anything — validate demand first |
+| `mvp-scaffold` | Starting a new product after validation passes |
+| `landing-page` | Creating a conversion-optimized product page |
+| `pitch-deck` | Preparing for fundraising or partnerships |
+| `growth-loop` | Designing retention and growth strategy |
+| `deploy` | Deploying to staging or production |
+| `security-review` | Before any deployment, or on auth/security changes |
+
+## Commands
+
+| Command | Description |
+|---|---|
+| `/review` | Code review of recent changes |
+| `/fix-issue` | Fix from tracked issue |
+| `/deploy` | Run deployment checklist |
+| `/validate` | Quick idea validation scorecard |
+| `/ship-it` | Full build → test → deploy pipeline |
+
+## Agents
+
+| Agent | Purpose |
+|---|---|
+| `code-reviewer` | Isolated, objective code review |
+| `security-auditor` | Deep security audit |
+| `startup-advisor` | Strategic decisions using lean framework |
+
+## Philosophy
+
+> "Start with community. Build lean. Grow sustainably."
+
+1. Validate before building
+2. Manual first, automate later
+3. Measure what matters
+4. Ship small, ship often
+5. Security is not optional
